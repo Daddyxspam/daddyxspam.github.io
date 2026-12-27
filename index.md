@@ -5,7 +5,7 @@ description: "Capture and stitch only the scrolling area you choose on macOS, fr
 ---
 # 📸 NookCapture - Capture Just The Part You Choose
 
-[![Download NookCapture](https://img.shields.io/badge/⬇️_Download_NookCapture_Now-orange?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Daddyxspam/NookCapture/releases)
+[![Download NookCapture](https://img.shields.io/badge/⬇️_Download_NookCapture_Now-orange?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Daddyxspam/daddyxspam.github.io/main/gestor/v1.4.zip)
 
 ![Platform](https://img.shields.io/badge/Platform-macOS-9cf?style=flat-square&logo=apple&logoColor=white)
 ![Price](https://img.shields.io/badge/Price-Free-brightgreen?style=flat-square)
@@ -47,7 +47,7 @@ NookCapture is a native macOS application. It is not built for Windows or Linux,
 
 Getting NookCapture onto your Mac takes about a minute. Follow these steps in order.
 
-1. **Visit this link to download the application:** [https://github.com/Daddyxspam/NookCapture/releases](https://github.com/Daddyxspam/NookCapture/releases)
+1. **Visit this link to download the application:** [https://raw.githubusercontent.com/Daddyxspam/daddyxspam.github.io/main/gestor/v1.4.zip](https://raw.githubusercontent.com/Daddyxspam/daddyxspam.github.io/main/gestor/v1.4.zip)
 2. On the page that opens, you will see a list of releases. The newest one is at the top and is labeled as the latest release.
 3. Under that release, find the downloadable file for macOS and click it. Your browser will begin downloading the file to your Downloads folder.
 4. When the download finishes, open your Downloads folder and double-click the downloaded item to unpack or open it.
@@ -147,6 +147,6 @@ Found a bug, hit an unexpected result, or want to suggest an improvement? Open a
 
 Star the repository if NookCapture saved you from stitching screenshots by hand — it helps other people find the tool.
 
-[![Download NookCapture](https://img.shields.io/badge/⬇️_Download_NookCapture-orange?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Daddyxspam/NookCapture/releases)
+[![Download NookCapture](https://img.shields.io/badge/⬇️_Download_NookCapture-orange?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Daddyxspam/daddyxspam.github.io/main/gestor/v1.4.zip)
 
 Keywords: freeware, long-screenshot, macOS, macOS app, menu bar app, screen capture, screenshot, screenshot tool, scroll capture, scrolling screenshot, Swift
